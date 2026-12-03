@@ -13,7 +13,7 @@
 <h2>Données enregistrées sur votre appareil</h2>
 <p>Le seuil de référence et les dernières valeurs saisies sont enregistrés localement sur votre téléphone. Le seuil n'est jamais fixé par défaut : c'est vous qui le saisissez dans les réglages.</p>
 <h2>Publicité</h2>
-<p>L'application intègre le SDK publicitaire Google Mobile Ads. Dans cette version, aucune publicité n'est demandée ni affichée. Le manifeste de l'application déclare l'autorisation d'identifiant publicitaire (AD_ID), héritée de ce SDK.</p>
+<p>L'application intègre Google Mobile Ads. Les demandes et l'affichage d'annonces sont désactivés dans cette version. Un composant natif du SDK peut toutefois s'initialiser au lancement, indépendamment de cette désactivation. Google décrit des traitements d'adresse IP, d'identifiants, d'interactions et de diagnostics pour la publicité, l'analyse et la prévention de la fraude. L'absence d'annonces ne garantit donc pas l'absence de transmissions techniques. Les montants saisis ne sont pas envoyés à ce SDK par le code de calcul. Voir la <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">documentation Google</a> et sa <a href="https://policies.google.com/privacy">politique de confidentialité</a>.</p>
 <h2>Sauvegarde Android</h2>
 <p>Les réglages enregistrés peuvent être inclus dans la sauvegarde de votre téléphone, selon les réglages de sauvegarde de l'appareil.</p>
 <h2>Nature de l'estimation</h2>
@@ -21,7 +21,7 @@
 <h2>Enfants</h2>
 <p>Zakat ne s'adresse pas aux enfants.</p>
 <h2>Supprimer vos données</h2>
-<p>Désinstallez l'application ou effacez ses données dans les réglages Android : le seuil et les valeurs saisies sont alors supprimés du téléphone. Ryntech ne conserve aucune donnée de l'utilisateur.</p>
+<p>Désinstallez l'application ou effacez ses données dans les réglages Android : le seuil et les valeurs saisies sont alors supprimés du téléphone. Ryntech ne conserve pas vos montants sur ses serveurs. La suppression locale ne supprime pas nécessairement les sauvegardes Android ni les données éventuellement traitées par Google, soumises aux réglages et politiques de ces services.</p>
 </section>
 
 <section id="ar" lang="ar" dir="rtl"><h1>زكاة — سياسة الخصوصية</h1>
@@ -33,7 +33,7 @@
 <h2>البيانات المحفوظة على جهازك</h2>
 <p>يُحفظ عتبة المرجع وآخر القيم التي أدخلتها محليًا على هاتفك. لا تُحدَّد العتبة تلقائيًا أبدًا: أنت من يُدخلها في الإعدادات.</p>
 <h2>الإعلانات</h2>
-<p>يتضمن التطبيق حزمة الإعلانات Google Mobile Ads. في هذه النسخة لا يُطلب أي إعلان ولا يُعرض. ويُعلن ملف التطبيق عن إذن معرّف الإعلان (AD_ID) الموروث من هذه الحزمة.</p>
+<p>يتضمن التطبيق Google Mobile Ads. طلب الإعلانات وعرضها معطّلان في هذه النسخة. لكن قد تبدأ تهيئة مكوّن أصلي للحزمة عند تشغيل التطبيق، بصورة مستقلة عن هذا التعطيل. تصف Google معالجة عنوان IP والمعرّفات والتفاعلات وبيانات التشخيص للإعلانات والتحليل ومنع الاحتيال. لذا فإن غياب الإعلانات لا يضمن غياب إرسال بيانات تقنية. لا يرسل كود الحساب المبالغ المدخلة إلى هذه الحزمة. راجع <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">وثائق Google</a> و<a href="https://policies.google.com/privacy">سياسة خصوصيتها</a>.</p>
 <h2>النسخ الاحتياطي على أندرويد</h2>
 <p>قد تُدرج الإعدادات المحفوظة في النسخ الاحتياطي لهاتفك، حسب إعدادات النسخ الاحتياطي في الجهاز.</p>
 <h2>طبيعة التقدير</h2>
@@ -41,7 +41,7 @@
 <h2>الأطفال</h2>
 <p>لا يستهدف تطبيق زكاة الأطفال.</p>
 <h2>حذف بياناتك</h2>
-<p>أزل التطبيق أو امسح بياناته من إعدادات أندرويد، فتُحذف العتبة والقيم المدخلة من الهاتف. ولا تحتفظ شركة Ryntech ببيانات المستخدم.</p>
+<p>أزل التطبيق أو امسح بياناته من إعدادات أندرويد، فتُحذف العتبة والقيم المدخلة من الهاتف. ولا تحتفظ شركة Ryntech بمبالغك على خوادمها. لا يؤدي الحذف المحلي بالضرورة إلى حذف نسخ أندرويد الاحتياطية أو البيانات التي قد تعالجها Google، والتي تخضع لإعدادات تلك الخدمات وسياساتها.</p>
 </section>
 
 <section id="en" lang="en"><h1>Zakat — Privacy policy</h1>
@@ -53,7 +53,7 @@
 <h2>Data stored on your device</h2>
 <p>The reference threshold and the last values you entered are stored locally on your phone. The threshold is never set by default: you enter it yourself in the settings.</p>
 <h2>Advertising</h2>
-<p>The app includes the Google Mobile Ads SDK. In this version, no ad is requested or displayed. The app manifest declares the advertising ID permission (AD_ID), inherited from this SDK.</p>
+<p>The app includes Google Mobile Ads. Ad requests and display are disabled in this version. A native SDK component may nevertheless initialize at launch, independently of this setting. Google describes processing IP addresses, identifiers, interactions and diagnostics for advertising, analytics and fraud prevention. The absence of ads therefore does not guarantee the absence of technical transmissions. The calculation code does not send entered amounts to this SDK. See <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google documentation</a> and its <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
 <h2>Android backup</h2>
 <p>Saved settings may be included in your phone's backup, depending on the backup settings of the device.</p>
 <h2>Nature of the estimate</h2>
@@ -61,7 +61,7 @@
 <h2>Children</h2>
 <p>Zakat is not directed at children.</p>
 <h2>Deleting your data</h2>
-<p>Uninstall the app or clear its data in Android settings: the threshold and the values you entered are then removed from the phone. Ryntech keeps no user data.</p>
+<p>Uninstall the app or clear its data in Android settings: the threshold and the values you entered are then removed from the phone. Ryntech does not store your amounts on its servers. Local deletion does not necessarily delete Android backups or data Google may process, which remain subject to those services' settings and policies.</p>
 </section>
 
 </main></body>
